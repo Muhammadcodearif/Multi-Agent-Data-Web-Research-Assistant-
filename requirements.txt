@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langgraph
+langchain-openai
+langchain-mcp-adapters
+mcp[cli]
+chromadb
+psycopg[binary]
+playwright
+langsmith
+python-dotenv
+sqlglot
+pytest
